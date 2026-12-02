@@ -5,7 +5,7 @@ inputs:
   node-version:
     description: 'Node.js version to use'
     required: false
-    default: '26.13.1'
+    default: '26.14.0'
   checkout-path:
     description: 'Path to checkout the repository'
     required: false
